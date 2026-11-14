@@ -11,7 +11,6 @@
 
 - 📫 How to reach me **saifullahofficial2008@gmail.com**
 
-- ⚡ Fun fact **I think I am very mischievous**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
