@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Saif Ullah</h1>
 <h3 align="center">A passionate Data Analyst from Pakistan</h3>
 
-<p align="left"> <img src="=flat" alt="Saif_Ullah" /> </p>
+<p align="left"> <img src="C:/Users/adv/Downloads/Professional Portrait on Blue Gradient" alt="Saif_Ullah" /> </p>
 
 - 🔭 I’m currently working on **Excel Based Project**
 
