@@ -10,9 +10,9 @@
 - 💬 Ask me about **my practice data project**
 - 📫 How to reach me: **saifullahofficial2008@gmail.com**
 
-<h3>role :</h3> </p> "Aspiring Data Analyst & Data Engineer"</p>
+<h3>Role :</h3> </p> "Aspiring Data Analyst & Data Engineer"</p>
 
-<h3>skills :</h3> <p>[
+<h3>Skills :</h3> <p>[
     "Excel",
     "SQL",
     "Power BI",
@@ -21,14 +21,14 @@
     "Cloud Technologies"
 ]
 </p>
-<h3>currently_learning :</h3> <p> [
+<h3>Currently_learning :</h3> <p> [
     "Data Analytics",
     "Python",
     "SQL",
     "Cloud & Data Engineering"
 ]
 </p>
-<h3>goal :</h3> <p>"Build real-world data solutions"</p>
+<h3>Goal :</h3> <p>"Build real-world data solutions"</p>
 
 <h3>Connect with me:</h3>
 <p>
