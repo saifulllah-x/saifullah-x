@@ -10,6 +10,26 @@
 - 💬 Ask me about **my practice data project**
 - 📫 How to reach me: **saifullahofficial2008@gmail.com**
 
+role = "Aspiring Data Analyst & Data Engineer"
+
+skills = [
+    "Excel",
+    "SQL",
+    "Power BI",
+    "Python",
+    "Data Engineering",
+    "Cloud Technologies"
+]
+
+currently_learning = [
+    "Data Analytics",
+    "Python",
+    "SQL",
+    "Cloud & Data Engineering"
+]
+
+goal = "Build real-world data solutions"
+
 <h3>Connect with me:</h3>
 <p>
   <a href="https://www.linkedin.com/in/saifullah-17x/">LinkedIn</a> |
